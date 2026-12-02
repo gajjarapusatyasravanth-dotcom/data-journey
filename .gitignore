@@ -1,0 +1,49 @@
+gitignore
+# ======================
+# Python
+# ======================
+# Virtual environments (rebuild with: pip install -r requirements.txt)
+.venv/
+venv/
+env/
+
+# Bytecode cache, auto-generated when Python runs
+__pycache__/
+*.pyc
+
+# Test and tool caches
+.pytest_cache/
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Secrets: NEVER commit these
+# ======================
+.env
+*.env
+secret*.txt
+*.pem
+*.key
+credentials.json
+
+# ======================
+# Data: too large for Git
+# ======================
+*.csv
+*.parquet
+*.xlsx
+data/
+# Exception: allow small sample files
+!sample_*.csv
+
+# ======================
+# Editors and OS
+# ======================
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
